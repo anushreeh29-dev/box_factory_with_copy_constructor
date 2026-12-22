@@ -20,4 +20,18 @@ public class Box {
     public Box(Box other) {
         this(other.length, other.width, other.height);
     }
+    
+    public double volume() {
+        return length * width * height;
+    }
+
+    // Returns the bigger box; a tie returns this box
+    public Box bigger(Box other) {
+        return this.volume() >= other.volume() ? this : other;
+    }
+
+    @Override
+    public String toString() {
+        return length + " x " + width + " x " + height + " (volume " + volume() + ")";
+    }
 }
