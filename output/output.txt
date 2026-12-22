@@ -1,0 +1,6 @@
+Default: 1.0 x 1.0 x 1.0 (volume 1.0)
+Parameterized: 2.0 x 3.0 x 4.0 (volume 24.0)
+Copy: 2.0 x 3.0 x 4.0 (volume 24.0)
+Separate object? true
+Bigger of a and b: 2.0 x 3.0 x 4.0 (volume 24.0)
+Error: Dimensions must be positive
